@@ -1,3 +1,4 @@
+
 gamevault/
 ├── app/
 │   ├── __init__.py          # Application Factory
